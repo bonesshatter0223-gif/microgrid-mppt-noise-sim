@@ -97,7 +97,7 @@ Part A 得到的整體追蹤效率 η 以**固定乘數**套用到光電功率�
 
 ```bash
 pip install numpy matplotlib
-python3 microgrid_mppt_sim.py     # 約 1~2 分鐘，結果輸出到 results/
+python3 microgrid_mppt_sim.py
 ```
 
 | 檔案 | 說明 |
